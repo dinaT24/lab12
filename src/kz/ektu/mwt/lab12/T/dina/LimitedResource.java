@@ -1,4 +1,4 @@
-package kz.ektu.mwt.lab12.toleuzhanova.dina;
+package kz.ektu.mwt.lab12.T.dina;
 
 // ресурс, которым одновременно могут пользоваться не более limit потоков
 public class LimitedResource {
