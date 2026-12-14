@@ -1,4 +1,4 @@
-package kz.ektu.mwt.lab12.toleuzhanova.dina;
+package kz.ektu.mwt.lab12.T.dina;
 
 import java.util.ArrayList;
 import java.util.List;
